@@ -44,6 +44,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0500-keyboard-row](https://github.com/ikashishyadav1107-ship-it/leetcode-solution/tree/master/0500-keyboard-row) |
 | [0784-letter-case-permutation](https://github.com/ikashishyadav1107-ship-it/leetcode-solution/tree/master/0784-letter-case-permutation) |
 | [1763-longest-nice-substring](https://github.com/ikashishyadav1107-ship-it/leetcode-solution/tree/master/1763-longest-nice-substring) |
+| [2027-minimum-moves-to-convert-string](https://github.com/ikashishyadav1107-ship-it/leetcode-solution/tree/master/2027-minimum-moves-to-convert-string) |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/ikashishyadav1107-ship-it/leetcode-solution/tree/master/2124-check-if-all-as-appears-before-all-bs) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/ikashishyadav1107-ship-it/leetcode-solution/tree/master/2243-calculate-digit-sum-of-a-string) |
 | [2379-minimum-recolors-to-get-k-consecutive-black-blocks](https://github.com/ikashishyadav1107-ship-it/leetcode-solution/tree/master/2379-minimum-recolors-to-get-k-consecutive-black-blocks) |
@@ -253,6 +254,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1217-minimum-cost-to-move-chips-to-the-same-position](https://github.com/ikashishyadav1107-ship-it/leetcode-solution/tree/master/1217-minimum-cost-to-move-chips-to-the-same-position) |
 | [1323-maximum-69-number](https://github.com/ikashishyadav1107-ship-it/leetcode-solution/tree/master/1323-maximum-69-number) |
 | [1710-maximum-units-on-a-truck](https://github.com/ikashishyadav1107-ship-it/leetcode-solution/tree/master/1710-maximum-units-on-a-truck) |
+| [2027-minimum-moves-to-convert-string](https://github.com/ikashishyadav1107-ship-it/leetcode-solution/tree/master/2027-minimum-moves-to-convert-string) |
 | [2279-maximum-bags-with-full-capacity-of-rocks](https://github.com/ikashishyadav1107-ship-it/leetcode-solution/tree/master/2279-maximum-bags-with-full-capacity-of-rocks) |
 | [2410-maximum-matching-of-players-with-trainers](https://github.com/ikashishyadav1107-ship-it/leetcode-solution/tree/master/2410-maximum-matching-of-players-with-trainers) |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/ikashishyadav1107-ship-it/leetcode-solution/tree/master/2567-minimum-score-by-changing-two-elements) |

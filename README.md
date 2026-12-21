@@ -101,6 +101,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2897-apply-operations-on-array-to-maximize-sum-of-squares](https://github.com/ikashishyadav1107-ship-it/leetcode-solution/tree/master/2897-apply-operations-on-array-to-maximize-sum-of-squares) |
 | [2996-smallest-missing-integer-greater-than-sequential-prefix-sum](https://github.com/ikashishyadav1107-ship-it/leetcode-solution/tree/master/2996-smallest-missing-integer-greater-than-sequential-prefix-sum) |
 | [3024-type-of-triangle](https://github.com/ikashishyadav1107-ship-it/leetcode-solution/tree/master/3024-type-of-triangle) |
+| [3028-ant-on-the-boundary](https://github.com/ikashishyadav1107-ship-it/leetcode-solution/tree/master/3028-ant-on-the-boundary) |
 | [3074-apple-redistribution-into-boxes](https://github.com/ikashishyadav1107-ship-it/leetcode-solution/tree/master/3074-apple-redistribution-into-boxes) |
 | [3105-longest-strictly-increasing-or-strictly-decreasing-subarray](https://github.com/ikashishyadav1107-ship-it/leetcode-solution/tree/master/3105-longest-strictly-increasing-or-strictly-decreasing-subarray) |
 | [3364-minimum-positive-sum-subarray](https://github.com/ikashishyadav1107-ship-it/leetcode-solution/tree/master/3364-minimum-positive-sum-subarray) |
@@ -402,6 +403,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [1606-find-servers-that-handled-most-number-of-requests](https://github.com/ikashishyadav1107-ship-it/leetcode-solution/tree/master/1606-find-servers-that-handled-most-number-of-requests) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/ikashishyadav1107-ship-it/leetcode-solution/tree/master/2243-calculate-digit-sum-of-a-string) |
+| [3028-ant-on-the-boundary](https://github.com/ikashishyadav1107-ship-it/leetcode-solution/tree/master/3028-ant-on-the-boundary) |
 | [3360-stone-removal-game](https://github.com/ikashishyadav1107-ship-it/leetcode-solution/tree/master/3360-stone-removal-game) |
 ## Ordered Set
 |  |
@@ -422,5 +424,6 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Prefix Sum
 |  |
 | ------- |
+| [3028-ant-on-the-boundary](https://github.com/ikashishyadav1107-ship-it/leetcode-solution/tree/master/3028-ant-on-the-boundary) |
 | [3364-minimum-positive-sum-subarray](https://github.com/ikashishyadav1107-ship-it/leetcode-solution/tree/master/3364-minimum-positive-sum-subarray) |
 <!---LeetCode Topics End-->

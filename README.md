@@ -83,6 +83,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0977-squares-of-a-sorted-array](https://github.com/ikashishyadav1107-ship-it/leetcode-solution/tree/master/0977-squares-of-a-sorted-array) |
 | [1005-maximize-sum-of-array-after-k-negations](https://github.com/ikashishyadav1107-ship-it/leetcode-solution/tree/master/1005-maximize-sum-of-array-after-k-negations) |
 | [1013-partition-array-into-three-parts-with-equal-sum](https://github.com/ikashishyadav1107-ship-it/leetcode-solution/tree/master/1013-partition-array-into-three-parts-with-equal-sum) |
+| [1037-valid-boomerang](https://github.com/ikashishyadav1107-ship-it/leetcode-solution/tree/master/1037-valid-boomerang) |
 | [1051-height-checker](https://github.com/ikashishyadav1107-ship-it/leetcode-solution/tree/master/1051-height-checker) |
 | [1217-minimum-cost-to-move-chips-to-the-same-position](https://github.com/ikashishyadav1107-ship-it/leetcode-solution/tree/master/1217-minimum-cost-to-move-chips-to-the-same-position) |
 | [1267-count-servers-that-communicate](https://github.com/ikashishyadav1107-ship-it/leetcode-solution/tree/master/1267-count-servers-that-communicate) |
@@ -125,6 +126,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0976-largest-perimeter-triangle](https://github.com/ikashishyadav1107-ship-it/leetcode-solution/tree/master/0976-largest-perimeter-triangle) |
 | [0991-broken-calculator](https://github.com/ikashishyadav1107-ship-it/leetcode-solution/tree/master/0991-broken-calculator) |
 | [1025-divisor-game](https://github.com/ikashishyadav1107-ship-it/leetcode-solution/tree/master/1025-divisor-game) |
+| [1037-valid-boomerang](https://github.com/ikashishyadav1107-ship-it/leetcode-solution/tree/master/1037-valid-boomerang) |
 | [1137-n-th-tribonacci-number](https://github.com/ikashishyadav1107-ship-it/leetcode-solution/tree/master/1137-n-th-tribonacci-number) |
 | [1217-minimum-cost-to-move-chips-to-the-same-position](https://github.com/ikashishyadav1107-ship-it/leetcode-solution/tree/master/1217-minimum-cost-to-move-chips-to-the-same-position) |
 | [1323-maximum-69-number](https://github.com/ikashishyadav1107-ship-it/leetcode-solution/tree/master/1323-maximum-69-number) |
@@ -432,4 +434,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [3028-ant-on-the-boundary](https://github.com/ikashishyadav1107-ship-it/leetcode-solution/tree/master/3028-ant-on-the-boundary) |
 | [3364-minimum-positive-sum-subarray](https://github.com/ikashishyadav1107-ship-it/leetcode-solution/tree/master/3364-minimum-positive-sum-subarray) |
+## Geometry
+|  |
+| ------- |
+| [1037-valid-boomerang](https://github.com/ikashishyadav1107-ship-it/leetcode-solution/tree/master/1037-valid-boomerang) |
 <!---LeetCode Topics End-->

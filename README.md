@@ -228,6 +228,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0108-convert-sorted-array-to-binary-search-tree](https://github.com/ikashishyadav1107-ship-it/leetcode-solution/tree/master/0108-convert-sorted-array-to-binary-search-tree) |
 | [0162-find-peak-element](https://github.com/ikashishyadav1107-ship-it/leetcode-solution/tree/master/0162-find-peak-element) |
+| [0278-first-bad-version](https://github.com/ikashishyadav1107-ship-it/leetcode-solution/tree/master/0278-first-bad-version) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/ikashishyadav1107-ship-it/leetcode-solution/tree/master/0350-intersection-of-two-arrays-ii) |
 | [0888-fair-candy-swap](https://github.com/ikashishyadav1107-ship-it/leetcode-solution/tree/master/0888-fair-candy-swap) |
 | [2540-minimum-common-value](https://github.com/ikashishyadav1107-ship-it/leetcode-solution/tree/master/2540-minimum-common-value) |
@@ -438,4 +439,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1037-valid-boomerang](https://github.com/ikashishyadav1107-ship-it/leetcode-solution/tree/master/1037-valid-boomerang) |
+## Interactive
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/ikashishyadav1107-ship-it/leetcode-solution/tree/master/0278-first-bad-version) |
 <!---LeetCode Topics End-->
